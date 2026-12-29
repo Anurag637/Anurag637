@@ -347,7 +347,7 @@ Quantitative engineering benchmarks measured across real-world workloads:
 ### ⚡ Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#5](https://github.com/Anurag637/QChat/pull/5) in [Anurag637/QChat](https://github.com/Anurag637/QChat)
+1. 🔒 Closed issue [#1](https://github.com/Anurag637/Deepfake-Detection/issues/1) in [Anurag637/Deepfake-Detection](https://github.com/Anurag637/Deepfake-Detection)
 <!--END_SECTION:activity-->
 
 ---
